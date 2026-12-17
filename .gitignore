@@ -1,0 +1,23 @@
+# Local assignment materials and reports
+*.pdf
+*.docx
+*.zip
+*.png
+*.jpg
+*.jpeg
+Завдання.txt
+
+# Build outputs, generated SpecFlow files and local settings
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.feature.cs
+
+# Test output
+TestResults/
+results/
+*.trx
+*.jtl
+jmeter.log
+
